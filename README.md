@@ -1,4 +1,4 @@
-<a href="https://virajbhardwaj.vercel.app/"><img src="images/banner.gif" width="100%" alt="Viraj Bhardwaj. I build robots and train models. A robot dog stands in the dark while its LiDAR maps the rooms around it, point by point."></a>
+<a href="https://virajbhardwaj.vercel.app/"><img src="images/banner.gif" width="100%" alt="Viraj Bhardwaj. I build robots and train models. A robot dog walks from room to room while its LiDAR maps what it can see, point by point."></a>
 
 I'm a first-year B.Tech Computer Science student at Thapar Institute (TIET). I build robots and embedded systems, and I train machine-learning models on my laptop.
 
